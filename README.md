@@ -6,7 +6,7 @@
 Computer Science and Engineering (CSE) Student    
 Embedded Systems | IoT | Python | AI
 
-## 📌 Project Overview
+## 📌 Project Overview. 
      
 Traditional mechanical locks and basic electronic safes often suffer from significant vulnerabilities: physical picking, lack of brute-force protection, absent visual feedback during interaction, and minimal alarm capabilities when unauthorized access is attempted. In environments demanding high security, such as commercial lockers, safe deposit boxes, or secure server cabinets, a standalone, robust electronic locking mechanism is essential. These traditional systems fail to provide immediate alerting mechanisms or automatic penalty lockouts, making them susceptible to prolonged, undetected attacks.
    
